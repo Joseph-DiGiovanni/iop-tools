@@ -13,7 +13,7 @@ PREFIX ?= /usr/local
 BINDIR ?= $(PREFIX)/bin
 PYTHON ?= python3
 
-NAMES = ioplibgen
+NAMES = ioplibgen ioplibdump
 PROGS = $(NAMES:%=%$(EXE))
 OBJDIR ?= build/$(notdir $(CC))
 
