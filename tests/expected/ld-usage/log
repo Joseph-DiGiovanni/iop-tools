@@ -1,0 +1,12 @@
+exit 1
+--- output
+ioplibld ($Revision: 1.6 $)
+  Usage:
+  	ioplibld [options] <object_file>... [ : <stub_ilb_data>...]
+	options:
+		-v
+		-L <lib-dir>
+		-l <static-lib>
+		-s <stub-source>
+		--nm <nm_path>
+--- messages

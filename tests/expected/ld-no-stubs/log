@@ -1,0 +1,5 @@
+exit 1
+--- output
+ Undefine symbols :
+    nowhere                  < libsum.a[unused.o] 
+--- messages

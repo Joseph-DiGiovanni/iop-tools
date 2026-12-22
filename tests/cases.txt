@@ -29,3 +29,18 @@ dump-no-ilb: ioplibdump tables.bin : missing.ilb
 dump-missing: ioplibdump missing.o tables.bin
 dump-touching: ioplibdump touching.bin : timer.ilb
 dump-longname: ioplibdump longname.bin : longname.ilb
+# ioplibld
+ld-usage: ioplibld
+ld-stubs: ioplibld --nm 'sh nm.sh' -L . -l sum -l puts -s o.s main.o sub.o : timer.ilb
+ld-verbose: ioplibld -v --nm 'sh nm.sh' -Lnone -L ./ -lsum -lputs -lsum -s- main.o sub.o : timer.ilb timer.ilb
+ld-lists: ioplibld -d -v --nm 'sh nm.sh' -L . -l puts -l sum main.o sub.o : timer.ilb
+ld-list-short: ioplibld -d --nm 'sh nm.sh' -L . -l sum main.o : timer.ilb
+ld-undefined: ioplibld --nm 'sh nm.sh' -L . -l sum -s o.s main.o lost.o : timer.ilb
+ld-no-stubs: ioplibld --nm 'sh nm.sh' -s o.s libsum.a
+ld-clash: ioplibld --nm 'sh nm.sh' main.o : timer.ilb clash.ilb
+ld-odd-nm: ioplibld --nm 'sh nm.sh' -d -v odd.o
+ld-flags-off: ioplibld --nm 'sh nm.sh' -d0 -v0 -L . -l sum -l puts main.o sub.o : timer.ilb
+ld-missing: ioplibld --nm 'sh nm.sh' main.o missing.o
+ld-no-static: ioplibld --nm 'sh nm.sh' -L . -l none main.o
+ld-no-ilb: ioplibld --nm 'sh nm.sh' -L . main.o : missing.ilb
+ld-bad-ilb: ioplibld --nm 'sh nm.sh' main.o : text.ilb broken.ilb

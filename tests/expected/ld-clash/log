@@ -1,0 +1,5 @@
+exit 1
+--- output
+--- messages
+clash 4: multiple definition of `timer_alloc'
+	mytimer: first defined here

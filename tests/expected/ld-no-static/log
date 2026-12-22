@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+static library "none" can't find

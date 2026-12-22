@@ -1,0 +1,14 @@
+exit 0
+--- output
+=== object file symbol list ===
+               ?:timer_alloc              < main.o 
+               ?:timer_get                < main.o 
+
+=== ilb symbol list ===
+timer_alloc               *:mytimer
+timer_exit                 :mytimer
+timer_get                 *:mytimer
+timer_init                 :mytimer
+timer_reinit               :mytimer
+
+--- messages

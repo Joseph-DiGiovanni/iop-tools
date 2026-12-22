@@ -1,0 +1,3 @@
+libputs.a[puts.o]:
+puts_all T 0000000000000000
+strsum U         

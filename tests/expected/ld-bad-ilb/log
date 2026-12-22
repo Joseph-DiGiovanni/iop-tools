@@ -1,0 +1,8 @@
+exit 1
+--- output
+ Undefine symbols :
+    strsum                   < main.o 
+    timer_alloc              < main.o 
+    timer_get                < main.o 
+--- messages
+"text.ilb" unknown file format !!!

@@ -1,0 +1,8 @@
+libsum.a[sum.o]:
+strsum T 0000000000000000
+addup U         
+libsum.a[unused.o]:
+unused T 0000000000000000
+nowhere U         
+libsum.a[add.o]:
+addup T 0000000000000000

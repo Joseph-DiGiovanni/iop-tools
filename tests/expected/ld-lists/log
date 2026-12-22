@@ -1,0 +1,28 @@
+exit 0
+--- output
+ioplibld: ($Revision: 1.6 $)
+  Read object file: main.o
+  Read object file: sub.o
+  file search       ./libputs.a 
+  Read object file: ./libputs.a
+  file search       ./libsum.a 
+  Read object file: ./libsum.a
+=== object file symbol list ===
+ libsum.a[add.o]:addup                    < libsum.a[sum.o] 
+          main.o:game_data               
+          main.o:game_main               
+libputs.a[puts.o]:puts_all                 < sub.o 
+ libsum.a[sum.o]:strsum                   < main.o libputs.a[puts.o] 
+               ?:timer_alloc              < main.o 
+               ?:timer_get                < main.o sub.o 
+               ?:timer_init               < sub.o 
+
+  Read ILB file   : timer.ilb
+=== ilb symbol list ===
+timer_alloc               *:mytimer
+timer_exit                 :mytimer
+timer_get                 *:mytimer
+timer_init                *:mytimer
+timer_reinit               :mytimer
+
+--- messages

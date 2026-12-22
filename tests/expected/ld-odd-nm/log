@@ -1,0 +1,12 @@
+exit 0
+--- output
+ioplibld: ($Revision: 1.6 $)
+  Read object file: odd.o
+=== object file symbol list ===
+           odd.o:game_main               
+           odd.o:not                     
+
+=== ilb symbol list ===
+
+--- messages
+Input data unknown format !!!
