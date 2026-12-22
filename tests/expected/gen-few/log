@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+few.tbl: number of Entries less than 4

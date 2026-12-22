@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+longname.tbl:1 Too long lib name

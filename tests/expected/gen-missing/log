@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+"missing.tbl" can't open

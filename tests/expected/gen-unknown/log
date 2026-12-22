@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+unknown.tbl:2 Unknown format

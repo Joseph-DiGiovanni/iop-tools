@@ -1,0 +1,14 @@
+# A library with every kind of statement.
+Libname	mytimer
+Version 1.12
+Flags	whatever
+Entry	timer_init	_start		# the first four
+Entry	timer_reinit	_retonly2
+Entry	timer_exit
+Entry	timer_reserved
+Entry	timer_alloc
+
+  Entry/1 timer_free#comment
+Entry/2	timer_debug	debug_hook
+Entry/12	timer_test
+Entry	timer_get	get

@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+level.tbl:2 Illegal level

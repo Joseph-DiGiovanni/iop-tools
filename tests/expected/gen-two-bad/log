@@ -1,0 +1,13 @@
+exit 1
+--- output
+ioplibgen ($Revision: 1.8 $)
+  Usage:
+  	ioplibgen [options] <libtablefile> 
+	options:
+		-l <openlevel>
+		-L <entrylevel>
+		-s <stub-asm-source>
+		-d <stub-ilb-data>
+		-e <entry-source>
+
+--- messages

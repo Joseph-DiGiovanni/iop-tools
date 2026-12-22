@@ -1,0 +1,22 @@
+# ioplibgen
+gen-usage: ioplibgen
+gen-all: ioplibgen -s o.s -d o.ilb -e o.e timer.tbl
+gen-level1: ioplibgen -l 1 -L 1 -s o.s -d o.ilb -e o.e timer.tbl
+gen-level-hex: ioplibgen -l 0x2 -L 0 -s o.s -d o.ilb -e o.e timer.tbl
+gen-level-below: ioplibgen -L -1 -e o.e timer.tbl
+gen-comment: ioplibgen -v -c mytimer.tbl -d o.ilb timer.tbl
+gen-stdout: ioplibgen -s- timer.tbl
+gen-check-only: ioplibgen timer.tbl
+gen-empty-stubs: ioplibgen -s o.s deep.tbl
+gen-empty-ilb: ioplibgen -d o.ilb -e o.e deep.tbl
+gen-few: ioplibgen -d o.ilb few.tbl
+gen-none: ioplibgen -d o.ilb none.tbl
+gen-longname: ioplibgen longname.tbl
+gen-version: ioplibgen version.tbl
+gen-level: ioplibgen level.tbl
+gen-unknown: ioplibgen unknown.tbl
+gen-unnamed: ioplibgen -d o.ilb unnamed.tbl
+gen-missing: ioplibgen missing.tbl
+gen-two: ioplibgen timer.tbl few.tbl
+gen-two-bad: ioplibgen timer.tbl few.tbl -x
+gen-no-output: ioplibgen -s no/o.s -d o.ilb -e no/o.e timer.tbl

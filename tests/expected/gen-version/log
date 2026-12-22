@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+version.tbl:2 illegal 'Version'
