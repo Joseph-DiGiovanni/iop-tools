@@ -1,4 +1,5 @@
 /build/
 /ioplibgen
+/ioplibld
 /ioplibdump
 /*.exe
