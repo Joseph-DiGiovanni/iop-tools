@@ -16,7 +16,7 @@ PROGS = $(NAMES:%=%$(EXE))
 OBJDIR ?= build/$(notdir $(CC))
 
 HDRS = $(wildcard src/*.h)
-COMMON =
+COMMON = $(OBJDIR)/util.o
 
 all: $(COMMON)
 
