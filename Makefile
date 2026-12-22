@@ -11,14 +11,14 @@ EXE ?=
 PREFIX ?= /usr/local
 BINDIR ?= $(PREFIX)/bin
 
-NAMES =
+NAMES = ioplibgen
 PROGS = $(NAMES:%=%$(EXE))
 OBJDIR ?= build/$(notdir $(CC))
 
 HDRS = $(wildcard src/*.h)
 COMMON = $(OBJDIR)/util.o $(OBJDIR)/ilb.o
 
-all: $(COMMON)
+all: $(PROGS)
 
 %$(EXE): $(OBJDIR)/%.o $(COMMON)
 	$(CC) $(CFLAGS) $(LDFLAGS) -o $@ $< $(COMMON)
@@ -29,7 +29,7 @@ $(OBJDIR)/%.o: src/%.c $(HDRS) | $(OBJDIR)
 $(OBJDIR):
 	mkdir -p $@
 
-install: $(COMMON)
+install: $(PROGS)
 	mkdir -p $(DESTDIR)$(BINDIR)
 	cp $(PROGS) $(DESTDIR)$(BINDIR)
 
