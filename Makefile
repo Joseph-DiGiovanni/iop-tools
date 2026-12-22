@@ -2,6 +2,7 @@
 #
 #   make                    build the programs with the system C compiler
 #   make CC=i686-w64-mingw32-gcc EXE=.exe   build them for Windows
+#   make check              run the tests
 #   make install PREFIX=/usr/local
 
 CC ?= cc
@@ -10,6 +11,7 @@ WARNINGS = -std=c99 -Wall -Wextra -pedantic
 EXE ?=
 PREFIX ?= /usr/local
 BINDIR ?= $(PREFIX)/bin
+PYTHON ?= python3
 
 NAMES = ioplibgen
 PROGS = $(NAMES:%=%$(EXE))
@@ -29,6 +31,10 @@ $(OBJDIR)/%.o: src/%.c $(HDRS) | $(OBJDIR)
 $(OBJDIR):
 	mkdir -p $@
 
+# The tests compare the programs' results with the recorded ones.
+check: $(PROGS)
+	$(PYTHON) tests/run.py --bin . --exe "$(EXE)"
+
 install: $(PROGS)
 	mkdir -p $(DESTDIR)$(BINDIR)
 	cp $(PROGS) $(DESTDIR)$(BINDIR)
@@ -36,5 +42,5 @@ install: $(PROGS)
 clean:
 	rm -rf build $(PROGS)
 
-.PHONY: all install clean
+.PHONY: all check install clean
 .PRECIOUS: $(OBJDIR)/%.o
