@@ -1,0 +1,14 @@
+exit 1
+--- output
+iopfixup ($Revision: 1.11 $)
+usage: iopfixup [options] elf_input_file
+  options:
+    -v
+    -m
+    -o <elf_relocatable_nosymbol_output_file>
+    -r <elf_relocatable_output_file>
+    -e <entry_point_symbol>
+    -t <.text start address>
+    -f <elf_fixedaddress_output_file>
+    -d
+--- messages

@@ -1,0 +1,5 @@
+exit 1
+--- output
+--- messages
+Unexcepted Symbol ``_end'':STT_OBJECT 
+abort

@@ -1,0 +1,6 @@
+exit 1
+--- output
+--- messages
+  unallocated variable `local'
+  unallocated variable `common'
+  undefined reference to `outside'

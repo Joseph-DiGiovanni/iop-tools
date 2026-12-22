@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+  `common' unknown symbol type ff03

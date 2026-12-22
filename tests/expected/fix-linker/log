@@ -1,0 +1,6 @@
+exit 1
+--- output
+--- messages
+Unexcepted Symbol ``etext'':STT_OBJECT 
+Unexcepted Symbol ``_gp'':STT_OBJECT 
+abort

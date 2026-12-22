@@ -1,0 +1,29 @@
+exit 0
+--- output
+  3: .rel.text    sh_name=0x000d sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000074,0x000010, sh_addralign= 4
+        sh_link=0x00000005, sh_info=0x00000001, sh_entsize=0x08(8)
+   ###: r_offset  r_type                r_sym
+   ---  --------  --------------------  -----------------------------------
+     0: 0x000000  0x02 R_MIPS_32        0x002[.data]
+     1: 0x000004  0x04 R_MIPS_26        0x003 start
+  4: .rel.data    sh_name=0x0017 sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000084,0x000010, sh_addralign= 4
+        sh_link=0x00000007, sh_info=0x00000002, sh_entsize=0x08(8)
+   ###: r_offset  r_type                r_sym
+   ---  --------  --------------------  -----------------------------------
+     0: 0x000000  0x02 R_MIPS_32        0x002 here
+     1: 0x000008  0x02 R_MIPS_32        0x003 there
+   ###: name       bind       type        st_value   st_size st_shndx
+   ---  ----------- ---------- ----------- ---------- ------ ------------------
+     1: <no name>   STB_LOCAL  STT_SECTION 0x00000000 0x0000  1 '.text'
+     2: <no name>   STB_LOCAL  STT_SECTION 0x00000000 0x0000  2 '.data'
+     3: start       STB_GLOBAL STT_FUNC    0x00000004 0x0000  1 '.text'
+   ###: name       bind       type        st_value   st_size st_shndx
+   ---  ----------- ---------- ----------- ---------- ------ ------------------
+     1: <no name>   STB_LOCAL  STT_SECTION 0x00000000 0x0000  2 '.data'
+     2: here        STB_GLOBAL STT_OBJECT  0x00000008 0x0000  2 '.data'
+     3: there       STB_GLOBAL STT_OBJECT  0x0000000c 0x0000  1 '.text'
+--- messages

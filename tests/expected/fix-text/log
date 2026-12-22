@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+text.ilb: not elf format

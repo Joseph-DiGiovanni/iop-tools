@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+Error: Cannot generate IRX file.  'fix-module.x' file type is ET_EXEC.

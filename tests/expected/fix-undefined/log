@@ -1,0 +1,5 @@
+exit 1
+--- output
+--- messages
+  undefined reference to `nowhere'
+  undefined reference to `elsewhere'

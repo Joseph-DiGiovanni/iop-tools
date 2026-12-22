@@ -1,0 +1,4 @@
+exit 1
+--- output
+--- messages
+Error: Cannot find entry symbol nothing

@@ -1,0 +1,4 @@
+exit 0
+--- output
+name:sample_mod version:1.2
+--- messages

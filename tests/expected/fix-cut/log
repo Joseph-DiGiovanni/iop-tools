@@ -1,0 +1,82 @@
+exit 0
+--- output
+ Elf header
+   e_ident = 0x7f+"ELF", class = ELFCLASS32, encode = ELFDATA2LSB
+             version = EV_CURRENT
+   e_type = ET_REL, e_machine = EM_MIPS, e_version = EV_CURRENT
+   e_entry = 0x0000000c,  e_phoff = 0x00000000, e_shoff = 0x0000036c
+   e_flags = 0x00000000 
+   e_ehsize = 0x0034,  e_phentsize = 0x0000, e_phnum = 0x0000
+   e_shentsize = 0x0028, e_shnum = 0x0012, e_shstrndx = 0x000f
+ Section header
+  1: .reginfo     sh_name=0x001b sh_type=SHT_MIPS_REGINFO
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000034,0x000018, sh_addralign= 4
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x01(1)
+        gpmask=0x08lx, cprmask=9000000c,00000000,00000000,00000000
+        gp=0x00007ff0
+  2: .init        sh_name=0x0024 sh_type=SHT_PROGBITS
+        sh_flas=0x00000006 ( SHF_ALLOC SHF_EXECINSTR )
+        sh_addr,sh_offset,sh_size=0x000000,0x00004c,0x00000c, sh_addralign= 1
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+  3: .rel.init    sh_name=0x002a sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x00063c,0x000008, sh_addralign= 4
+        sh_link=0x00000010, sh_info=0x00000002, sh_entsize=0x08(8)
+  4: .text        sh_name=0x0034 sh_type=SHT_PROGBITS
+        sh_flas=0x00000006 ( SHF_ALLOC SHF_EXECINSTR )
+        sh_addr,sh_offset,sh_size=0x000000,0x000060,0x000020, sh_addralign=16
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+  5: .rel.text    sh_name=0x003a sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000644,0x000018, sh_addralign= 4
+        sh_link=0x00000010, sh_info=0x00000004, sh_entsize=0x08(8)
+  6: .data        sh_name=0x0044 sh_type=SHT_PROGBITS
+        sh_flas=0x00000003 ( SHF_WRITE SHF_ALLOC )
+        sh_addr,sh_offset,sh_size=0x000000,0x000080,0x000020, sh_addralign=16
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+  7: .rel.data    sh_name=0x004a sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x00065c,0x000020, sh_addralign= 4
+        sh_link=0x00000010, sh_info=0x00000006, sh_entsize=0x08(8)
+  8: .extra       sh_name=0x0054 sh_type=SHT_PROGBITS
+        sh_flas=0x00000003 ( SHF_WRITE SHF_ALLOC )
+        sh_addr,sh_offset,sh_size=0x000000,0x0000a0,0x000004, sh_addralign= 4
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+  9: .rel.extra   sh_name=0x005b sh_type=SHT_REL
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x00067c,0x000008, sh_addralign= 4
+        sh_link=0x00000010, sh_info=0x00000008, sh_entsize=0x08(8)
+ 10: .sdata       sh_name=0x0066 sh_type=SHT_PROGBITS
+        sh_flas=0x10000003 ( SHF_WRITE SHF_ALLOC SHF_MIPS_GPREL )
+        sh_addr,sh_offset,sh_size=0x000000,0x0000b0,0x000010, sh_addralign=16
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+ 11: .sbss        sh_name=0x006d sh_type=SHT_NOBITS
+        sh_flas=0x10000003 ( SHF_WRITE SHF_ALLOC SHF_MIPS_GPREL )
+        sh_addr,sh_offset,sh_size=0x000000,0x0000c0,0x000008, sh_addralign= 8
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+ 12: .bss         sh_name=0x0073 sh_type=SHT_NOBITS
+        sh_flas=0x00000003 ( SHF_WRITE SHF_ALLOC )
+        sh_addr,sh_offset,sh_size=0x000000,0x0000c0,0x000020, sh_addralign=16
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+ 13: .comment     sh_name=0x0078 sh_type=SHT_PROGBITS
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x0000c0,0x000004, sh_addralign= 1
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+ 14: .mdebug      sh_name=0x0081 sh_type=SHT_MIPS_DEBUG
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000004,0x0000c4,0x00021c, sh_addralign= 4
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x01(1)
+ 15: .shstrtab    sh_name=0x0011 sh_type=SHT_STRTAB
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x0002e0,0x000089, sh_addralign= 1
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+ 16: .symtab      sh_name=0x0001 sh_type=SHT_SYMTAB
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000684,0x000190, sh_addralign= 4
+        sh_link=0x00000011, sh_info=0x00000013, sh_entsize=0x10(16)
+ 17: .strtab      sh_name=0x0009 sh_type=SHT_STRTAB
+        sh_flas=0x00000000 ( )
+        sh_addr,sh_offset,sh_size=0x000000,0x000814,0x000029, sh_addralign= 1
+        sh_link=0x00000000, sh_info=0x00000000, sh_entsize=0x00(0)
+--- messages

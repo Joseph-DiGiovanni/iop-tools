@@ -1,3 +1,35 @@
+# iopfixup; tests/src has the sources of its objects
+fix-usage: iopfixup
+fix-usage-all: iopfixup -v
+fix-module: iopfixup -m -o o.irx -r o.rel fix-module.o
+fix-entry: iopfixup -e other_entry -o o.irx fix-module.o
+fix-no-entry: iopfixup -e nothing -o o.irx fix-module.o
+fix-address: iopfixup -t 12340 -f o.elf fix-module.o
+fix-address-stripped: iopfixup -o o.irx -t 0x80030000 -f o.elf fix-module.o
+fix-no-address: iopfixup -f o.elf fix-plain.o
+fix-plain: iopfixup -v -m -o o.irx -r o.rel fix-plain.o
+fix-dump-object: iopfixup -d fix-plain.o
+fix-dump-irx: iopfixup -d fix-module.irx
+fix-dump-exec: iopfixup -d fix-module.x
+fix-dump-all: iopfixup -df fix-module.o
+fix-dump-symbols: iopfixup -d6 fix-module.rel
+fix-dump-other: iopfixup -d10 fix-plain.o
+fix-irx: iopfixup -m -o o.irx -t 8000 -f o.elf fix-module.irx
+fix-rel: iopfixup -m -o o.irx -r o.rel -f o.elf -t 8000 fix-module.rel
+fix-exec: iopfixup -f o.elf fix-module.x
+fix-exec-irx: iopfixup -o o.irx fix-module.x
+fix-check-only: iopfixup fix-module.o
+fix-undefined: iopfixup -o o.irx fix-undefined.o
+fix-common: iopfixup -o o.irx fix-common.o
+fix-unlinked: iopfixup -o o.irx fix-unlinked.o
+fix-clash: iopfixup -o o.irx fix-clash.o
+fix-text: iopfixup -o o.irx text.ilb
+fix-missing: iopfixup missing.o
+fix-two: iopfixup fix-plain.o fix-module.o
+fix-two-bad: iopfixup fix-plain.o fix-module.o -x
+fix-flags-off: iopfixup -d0 -m0 -v0 -o o.irx fix-module.o
+fix-cut: iopfixup -d fix-cut.o
+fix-no-output: iopfixup -o no/o.irx fix-module.o
 # ioplibgen
 gen-usage: ioplibgen
 gen-all: ioplibgen -s o.s -d o.ilb -e o.e timer.tbl
@@ -44,3 +76,14 @@ ld-missing: ioplibld --nm 'sh nm.sh' main.o missing.o
 ld-no-static: ioplibld --nm 'sh nm.sh' -L . -l none main.o
 ld-no-ilb: ioplibld --nm 'sh nm.sh' -L . main.o : missing.ilb
 ld-bad-ilb: ioplibld --nm 'sh nm.sh' main.o : text.ilb broken.ilb
+# tests/src/odd.py makes these
+fix-dump-many: iopfixup -d8 fix-many.o
+fix-tables: iopfixup -o o.irx -r o.rel -t 1000 -f o.elf fix-tables.o
+fix-dump-tables: iopfixup -d6 fix-tables.o
+fix-self: iopfixup -r o.rel fix-self.o
+fix-absolute: iopfixup -t 1000 -f o.elf fix-absolute.rel
+fix-twice: iopfixup -o o.irx -r o.rel fix-twice.o
+fix-linker: iopfixup -r o.rel fix-linker.o
+fix-away: iopfixup -r o.rel fix-away.o
+fix-chain: iopfixup -t 100 -f o.elf fix-chain.o
+fix-order: iopfixup -r o.rel fix-order.o
