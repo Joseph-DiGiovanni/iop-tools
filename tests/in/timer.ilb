@@ -1,0 +1,9 @@
+#IOP-ILB# $Id$
+L mytimer
+V 0x010c
+F 0x0000
+E 000 timer_init
+E 001 timer_reinit
+E 002 timer_exit
+E 004 timer_alloc
+E 008 timer_get

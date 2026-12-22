@@ -1,0 +1,6 @@
+exit 1
+--- output
+ioplibdump ($Revision: 1.5 $)
+  Usage:
+  	ioplibdump  <object_file>... [: <stub_ilb_data>...]
+--- messages

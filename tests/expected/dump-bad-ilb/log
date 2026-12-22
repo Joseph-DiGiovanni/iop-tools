@@ -1,0 +1,8 @@
+exit 0
+--- output
+File: tables.bin
+  Import "mytimer" (1.2)	#4 #5 #8 
+  Export "exporter"(2.3)	5 entrise
+  Import "other"   (1.1)	#12 
+--- messages
+"text.ilb" unknown file format !!!

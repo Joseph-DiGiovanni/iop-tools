@@ -1,0 +1,5 @@
+#IOP-ILB# [cut]
+L mytimer
+0x010c
+F 0x0000
+E 000 timer_init

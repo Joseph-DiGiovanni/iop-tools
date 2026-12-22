@@ -20,3 +20,12 @@ gen-missing: ioplibgen missing.tbl
 gen-two: ioplibgen timer.tbl few.tbl
 gen-two-bad: ioplibgen timer.tbl few.tbl -x
 gen-no-output: ioplibgen -s no/o.s -d o.ilb -e no/o.e timer.tbl
+# ioplibdump
+dump-usage: ioplibdump
+dump-tables: ioplibdump tables.bin
+dump-ilb: ioplibdump tables.bin : timer.ilb
+dump-bad-ilb: ioplibdump tables.bin : text.ilb broken.ilb
+dump-no-ilb: ioplibdump tables.bin : missing.ilb
+dump-missing: ioplibdump missing.o tables.bin
+dump-touching: ioplibdump touching.bin : timer.ilb
+dump-longname: ioplibdump longname.bin : longname.ilb
